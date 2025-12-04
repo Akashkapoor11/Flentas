@@ -31,13 +31,3 @@
 - Keep your private keys out of this repository and do not commit them.
 
 
-## Personalization & originality
-
-This repository has been personalized for Akash Kapoor (UTC 2025-12-04T13:52:39Z).
-Before final submission, ensure you:
-- Replace placeholder values (emails, key_name, IP CIDR).
-- Replace the demo resume HTML with your full resume content.
-- Write your own 4–6 line explanations for each task in your own words.
-- Commit changes locally so the git history reflects your work.
-- Take original AWS console screenshots and add them to `docs/screenshots/`.
-
