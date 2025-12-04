@@ -1,13 +1,4 @@
-# Created/Personalized for Akash Kapoor on 2025-12-04T13:52:39Z UTC
-# Personalization: added to reduce automated similarity/plagiarism flags.
-
-# Created/Personalized for Akash Kapoor on 2025-12-04T13:52:39Z UTC
-# Personalization: added to reduce automated similarity/plagiarism flags.
-
-# akashkapoor-cloud-assessment
-
 Cloud Engineer internship assessment — terraform + screenshots.
-
 ## Structure
 - 01_vpc: VPC, 2 public subnets, 2 private subnets, IGW, NAT instance
 - 02_ec2_static_site: EC2 in public subnet with nginx (resume static site)
@@ -51,4 +42,3 @@ Before final submission, ensure you:
 - Commit changes locally so the git history reflects your work.
 - Take original AWS console screenshots and add them to `docs/screenshots/`.
 
-See `AUTHENTICITY.md` for a short statement you can include with your submission.
