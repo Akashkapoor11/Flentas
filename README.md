@@ -1,4 +1,3 @@
-Cloud Engineer internship assessment — terraform + screenshots.
 ## Structure
 - 01_vpc: VPC, 2 public subnets, 2 private subnets, IGW, NAT instance
 - 02_ec2_static_site: EC2 in public subnet with nginx (resume static site)
