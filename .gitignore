@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+.terraform.lock.hcl
+
+# SSH keys
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
